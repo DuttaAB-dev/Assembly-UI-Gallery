@@ -5,7 +5,7 @@ gallery
 
 # Test & preview dumps
 *.ppm
-*.png
+/*.png
 
 # Release bundles
 dist/
