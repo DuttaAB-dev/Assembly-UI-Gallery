@@ -1,0 +1,51 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build-and-release:
+    name: Build & Publish Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Assembly-UI-Gallery
+        uses: actions/checkout@v4
+        with:
+          path: Assembly-UI-Gallery
+
+      - name: Checkout Assembly-UI
+        uses: actions/checkout@v4
+        with:
+          repository: DuttaAB-dev/Assembly-UI
+          path: assembly-ui
+
+      - name: Install Build Prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y binutils make tar gzip
+
+      - name: Build Gallery Binary & Verify Headless Dump
+        working-directory: Assembly-UI-Gallery
+        run: |
+          make clean
+          VERSION="${GITHUB_REF_NAME#v}" make release
+          ./gallery --dump preview_gallery.ppm 960 720 0
+          rm -f preview_gallery.ppm
+
+      - name: Create GitHub Release & Upload Assets
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Release ${{ github.ref_name }}"
+          tag_name: ${{ github.ref_name }}
+          draft: false
+          prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') }}
+          files: |
+            Assembly-UI-Gallery/dist/assembly-ui-gallery
+            Assembly-UI-Gallery/dist/assembly-ui-gallery-${{ github.ref_name }}-linux-x86_64.tar.gz
+            Assembly-UI-Gallery/dist/SHA256SUMS.txt
+          generate_release_notes: true

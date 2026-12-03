@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+build/
+gallery
+
+# Test & preview dumps
+*.ppm
+*.png
+
+# Release bundles
+dist/
