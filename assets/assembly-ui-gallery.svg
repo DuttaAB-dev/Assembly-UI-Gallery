@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#303036"/>
+      <stop offset="100%" stop-color="#1E1E22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#62A0EA"/>
+      <stop offset="100%" stop-color="#3584E4"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle container -->
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="url(#bg)" stroke="#484852" stroke-width="4"/>
+  <!-- CSD headerbar hint -->
+  <rect x="34" y="34" width="188" height="32" rx="12" fill="#3A3A42"/>
+  <circle cx="52" cy="50" r="5" fill="#E01B24"/>
+  <circle cx="70" cy="50" r="5" fill="#F6D32D"/>
+  <circle cx="88" cy="50" r="5" fill="#2EC27E"/>
+  <rect x="116" y="45" width="76" height="10" rx="5" fill="#77767B"/>
+  <!-- Left sidebar card -->
+  <rect x="34" y="78" width="54" height="144" rx="14" fill="#26262C" stroke="#3D3D46" stroke-width="2"/>
+  <rect x="42" y="90" width="38" height="14" rx="6" fill="url(#accent)"/>
+  <rect x="42" y="114" width="38" height="10" rx="5" fill="#5E5C64"/>
+  <rect x="42" y="134" width="32" height="10" rx="5" fill="#5E5C64"/>
+  <rect x="42" y="154" width="36" height="10" rx="5" fill="#5E5C64"/>
+  <!-- Right widget canvas -->
+  <rect x="98" y="78" width="124" height="144" rx="14" fill="#2A2A30" stroke="#3D3D46" stroke-width="2"/>
+  <!-- Primary button widget -->
+  <rect x="112" y="92" width="96" height="26" rx="11" fill="url(#accent)"/>
+  <rect x="130" y="102" width="60" height="6" rx="3" fill="#FFFFFF"/>
+  <!-- Switch ON widget -->
+  <rect x="112" y="132" width="44" height="22" rx="11" fill="#3584E4"/>
+  <circle cx="145" cy="143" r="8" fill="#FFFFFF"/>
+  <!-- Checkbox checked -->
+  <rect x="168" y="132" width="22" height="22" rx="6" fill="#2EC27E"/>
+  <path d="M174 143 L178 147 L185 138" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Slider widget -->
+  <rect x="112" y="176" width="96" height="8" rx="4" fill="#464652"/>
+  <rect x="112" y="176" width="60" height="8" rx="4" fill="url(#accent)"/>
+  <circle cx="172" cy="180" r="10" fill="#FFFFFF" stroke="#3584E4" stroke-width="3"/>
+  <!-- Status pill -->
+  <rect x="112" y="198" width="44" height="12" rx="6" fill="#ED9A1E"/>
+  <rect x="164" y="198" width="44" height="12" rx="6" fill="#2EC27E"/>
+</svg>

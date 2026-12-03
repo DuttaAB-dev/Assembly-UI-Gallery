@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Assembly UI Gallery
+GenericName=UI Component Showcase
+Comment=Interactive widgets and framework showcase in pure assembly (Wayland + X11)
+Exec=assembly-ui-gallery
+Icon=assembly-ui-gallery
+Categories=Development;GUIDesigner;
+Keywords=ui;widgets;gallery;assembly;wayland;x11;
+Terminal=false
+StartupNotify=false

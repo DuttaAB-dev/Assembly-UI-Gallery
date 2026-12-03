@@ -1,6 +1,6 @@
 # Assembly-UI Gallery
 
-An interactive **Widgets & Framework Showcase** written in pure **x86_64 GNU assembly** (`as` + `ld`), powered by [**Assembly-UI**](https://github.com/DuttaAB-dev/Assembly-UI).
+An interactive **Widgets & Framework Showcase** written in pure **x86_64 GNU assembly** (`as` + `ld`), powered by [**Assembly**Assembly-UI**UI**](https://github.comhttps://github.com/DuttaABDuttaAB-dev/Assembly-UIdev/Assembly-UI).
 
 ## Features
 
@@ -29,6 +29,12 @@ If `assembly-ui` is located somewhere else, pass `UI_DIR=/path/to/assembly-ui`:
 
 ```bash
 make UI_DIR=/path/to/assembly-ui
+```
+
+To package a standalone AppImage (requires `appimagetool`):
+
+```bash
+make appimage
 ```
 
 ## Keyboard Shortcuts
